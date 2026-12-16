@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "labyitems",
+  "version": "${version}",
+  "name": "LabyItems",
+  "description": "A collection of custom items and blocks for Minecraft.",
+  "authors": ["faswikos"],
+  "contact": {
+    "sources": "https://github.com/faswikos/LabyItems"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.labyitems.LabyItems"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
