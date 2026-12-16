@@ -1,6 +1,8 @@
 package dev.labyitems;
 
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.Item;
+import net.minecraft.item.ItemGroups;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
@@ -23,6 +25,11 @@ public final class ModItems {
     }
 
     public static void initialize() {
-        LabyItems.LOGGER.info("Registered LabyItems items.");
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS)
+                .register(entries -> entries.add(COSMIC_HANDLE));
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS)
+                .register(entries -> entries.add(COSMIC_PICKAXE));
+
+        LabyItems.LOGGER.info("Registered and added LabyItems items to creative tabs.");
     }
 }
