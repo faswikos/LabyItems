@@ -1,10 +1,11 @@
 package dev.labyitems;
 
-import net.minecraft.item.Item;
-import net.minecraft.item.Items;
-import net.minecraft.registry.RegistryKey;
-import net.minecraft.registry.RegistryKeys;
-import net.minecraft.util.Identifier;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 
 public final class ModItems {
     public static final Item COSMIC_HANDLE = register("cosmic_handle");
@@ -13,9 +14,12 @@ public final class ModItems {
     private ModItems() {}
 
     private static Item register(String name) {
-        Identifier id = Identifier.of(LabyItems.MOD_ID, name);
-        RegistryKey<Item> key = RegistryKey.of(RegistryKeys.ITEM, id);
-        return Items.register(key, Item::new, new Item.Settings());
+        ResourceKey<Item> key = ResourceKey.create(
+                Registries.ITEM,
+                ResourceLocation.fromNamespaceAndPath(LabyItems.MOD_ID, name)
+        );
+        Item item = new Item(new Item.Properties().setId(key));
+        return Registry.register(BuiltInRegistries.ITEM, key, item);
     }
 
     public static void initialize() {
