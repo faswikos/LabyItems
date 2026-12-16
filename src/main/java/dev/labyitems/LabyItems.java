@@ -10,6 +10,7 @@ public final class LabyItems implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        ModItems.initialize();
         LOGGER.info("LabyItems loaded. Let the item-making begin!");
     }
 }
