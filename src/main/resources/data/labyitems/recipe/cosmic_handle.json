@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" PE", " B ", " RG"],
+  "key": {
+    "P": "minecraft:ender_pearl",
+    "E": "minecraft:amethyst_shard",
+    "B": "minecraft:blaze_rod",
+    "R": "minecraft:blaze_rod",
+    "G": "minecraft:glowstone_dust"
+  },
+  "result": {"id": "labyitems:cosmic_handle", "count": 1}
+}
