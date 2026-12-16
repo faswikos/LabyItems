@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ASN", " H ", " H "],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "S": "minecraft:nether_star",
+    "N": "minecraft:prismarine_crystals",
+    "H": "labyitems:cosmic_handle"
+  },
+  "result": {"id": "labyitems:cosmic_pickaxe", "count": 1}
+}
