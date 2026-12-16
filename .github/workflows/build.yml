@@ -29,6 +29,6 @@ jobs:
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
-          name: LabyItems-${{ github.sha }}
-          path: build/libs/*.jar
+          name: LabyItems
+          path: build/libs/labyitems-0.1.0.jar
           if-no-files-found: error
